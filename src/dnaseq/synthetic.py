@@ -110,6 +110,6 @@ def demo_reference_and_variant() -> tuple[str, str, list[dict]]:
         {"position": 7, "ref": "A", "var": "G", "effect": "missense",
          "ref_codon": "AAA", "var_codon": "AGA", "ref_aa": "K", "var_aa": "R"},
         {"position": 9, "ref": "C", "var": "T", "effect": "nonsense",
-         "ref_codon": "CAA", "var_codon": "TAA", "ref_aa": "Q", "var_aa": "W"},
+         "ref_codon": "CAA", "var_codon": "TAA", "ref_aa": "Q", "var_aa": "*"},
     ]
     return reference, variant, expected
