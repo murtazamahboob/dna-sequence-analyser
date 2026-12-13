@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dna-sequence-analyser"
+version = "1.0.0"
+description = "Bioinformatics DNA sequence analyser from scratch: GC content and k-mer profiling, ORF finder over all 6 frames, restriction-site scan, primer melting-temperature estimate, Needleman-Wunsch and Smith-Waterman alignment with traceback, UPGMA phylogeny with Newick and SVG export, and codon-level mutation-effect reporting. Standard library only, fully offline, fictional sequences only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+dnaseq = "dnaseq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
